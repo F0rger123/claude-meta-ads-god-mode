@@ -1,31 +1,27 @@
-<div align="center">
+<p align="center">
+  <img src="assets/hero.webp" alt="A finished ad campaign for a made-up remodeling company sits paused. Claude tries the switch and is blocked. A yellow card asks to start spending 60 dollars a day, a person clicks yes, and only then does the switch turn on." width="100%">
+</p>
 
-<img src="assets/banner.svg" alt="Claude Meta Ads God Mode - a safety-first paid-media operating system for Claude" width="100%"/>
+<p align="center">
+  <a href="https://github.com/F0rger123/claude-meta-ads-god-mode/stargazers"><img src="https://img.shields.io/github/stars/F0rger123/claude-meta-ads-god-mode?style=flat-square&labelColor=0b1a33&color=ffd400&logo=github&logoColor=white" alt="GitHub stars"></a>
+  <a href="https://github.com/F0rger123/claude-meta-ads-god-mode/actions/workflows/ci.yml"><img src="https://github.com/F0rger123/claude-meta-ads-god-mode/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="connectors/meta/README.md"><img src="https://img.shields.io/badge/Meta%20Ads-official%20MCP-0866ff?style=flat-square&labelColor=0b1a33" alt="Meta Ads official MCP"></a>
+  <a href="connectors/google/README.md"><img src="https://img.shields.io/badge/Google%20Ads-API%20v26-0866ff?style=flat-square&labelColor=0b1a33" alt="Google Ads API v26"></a>
+  <a href="#-tests"><img src="https://img.shields.io/badge/tests-204%20passing-0866ff?style=flat-square&labelColor=0b1a33" alt="204 tests passing"></a>
+  <img src="https://img.shields.io/badge/works%20with-Claude%20Code%20%C2%B7%20Codex-0866ff?style=flat-square&labelColor=0b1a33" alt="Works with Claude Code and Codex">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0866ff?style=flat-square&labelColor=0b1a33" alt="MIT license"></a>
+</p>
 
-<br/>
+<h3 align="center">Claude builds, checks and reports on your Meta and Google ads.<br>Every campaign starts paused, and nothing spends until you say yes.</h3>
 
-[![CI](https://github.com/F0rger123/claude-meta-ads-god-mode/actions/workflows/ci.yml/badge.svg)](https://github.com/F0rger123/claude-meta-ads-god-mode/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-22c55e?style=flat)](LICENSE)
-[![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-d97757?style=flat&logo=anthropic&logoColor=white)](#-install-in-60-seconds)
-[![Meta Ads](https://img.shields.io/badge/Meta%20Ads-official%20MCP-0866ff?style=flat&logo=meta&logoColor=white)](connectors/meta/README.md)
-[![Google Ads](https://img.shields.io/badge/Google%20Ads-API%20v26-4285F4?style=flat&logo=googleads&logoColor=white)](connectors/google/README.md)
-[![Python](https://img.shields.io/badge/python-3.9%2B-3776AB?style=flat&logo=python&logoColor=white)](#-tests)
-[![Tests](https://img.shields.io/badge/tests-204%20passing-22c55e?style=flat)](#-tests)
-[![Skills](https://img.shields.io/badge/skills-137%20on--demand-a033ff?style=flat)](#-the-skill-umbrella)
-[![Codex](https://img.shields.io/badge/Codex-plugin-111827?style=flat&logo=openai&logoColor=white)](#-install-in-60-seconds)
+<p align="center">
+  <a href="#-install-in-60-seconds"><b>Install in 60 seconds</b></a> ·
+  <a href="#-just-talk-to-it"><b>What you can say</b></a> ·
+  <a href="#-the-write-gate"><b>How the switch works</b></a> ·
+  <a href="#-agency-mode-ten-clients-one-operator"><b>Run it for clients</b></a>
+</p>
 
-**Turn Claude into a senior paid-media operator that cannot spend your money by accident.**
-
-[Install](#-install-in-60-seconds) ·
-[What you can say](#-just-talk-to-it) ·
-[Safety](#-the-write-gate) ·
-[Skill umbrella](#-the-skill-umbrella) ·
-[Connectors](#-connectors) ·
-[Commands](#-commands)
-
-</div>
-
-<p align="center"><a href="https://github.com/F0rger123/claude-business-god-mode"><img src="https://img.shields.io/badge/part%20of-Claude%20Business%20God%20Mode-f59e0b?style=for-the-badge" alt="Part of Claude Business God Mode"></a></p>
+<p align="center"><sub>⭐ If it stops one bad campaign, a star helps the next advertiser find it.</sub></p>
 
 ---
 
