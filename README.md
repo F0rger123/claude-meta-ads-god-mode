@@ -285,7 +285,7 @@ flowchart LR
 <summary><b>What a budget change looks like</b></summary>
 
 ```text
-CLIENT: Oak & Iron Remodeling (d-hauss-remodeling) | PLATFORM: meta | ACCOUNT: act_...
+CLIENT: Oak & Iron Remodeling (oak-iron-remodeling) | PLATFORM: meta | ACCOUNT: act_...
 CURRENT BUDGET : 50.00 USD (daily)
 PROPOSED BUDGET: 60.00 USD (daily)
 PERCENT CHANGE : +20.0%
