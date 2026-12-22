@@ -50,14 +50,14 @@ Most "AI ads" setups give a model an API token and hope for the best. **God Mode
 ## 💬 Just talk to it
 
 ```text
-Add D-Hauss Remodeling as a new ads client.
-Review D-Hauss ads this week.
+Add Oak & Iron Remodeling as a new ads client.
+Review Oak & Iron ads this week.
 Show me what wasted the most spend this month.
 Build a York, PA kitchen-remodel lead campaign on Meta at $60/day.
 Compare Meta and Google for this client.
-Something is overspending on D-Hauss. Stop it.
+Something is overspending on Oak & Iron. Stop it.
 Review all my clients. Which ones need attention?
-What's actually worked for D-Hauss so far?
+What's actually worked for Oak & Iron so far?
 Make three graphic ads for the free-consult offer.
 Run the weekly review every Monday morning.
 ```
@@ -285,7 +285,7 @@ flowchart LR
 <summary><b>What a budget change looks like</b></summary>
 
 ```text
-CLIENT: D-Hauss Remodeling (d-hauss-remodeling) | PLATFORM: meta | ACCOUNT: act_...
+CLIENT: Oak & Iron Remodeling (d-hauss-remodeling) | PLATFORM: meta | ACCOUNT: act_...
 CURRENT BUDGET : 50.00 USD (daily)
 PROPOSED BUDGET: 60.00 USD (daily)
 PERCENT CHANGE : +20.0%
@@ -303,7 +303,7 @@ The write only goes through if its amount matches this plan exactly. That rule w
 <summary><b>What a paused-first launch looks like</b></summary>
 
 ```text
-You:    Build a Meta campaign for D-Hauss Remodeling targeting homeowners around York, PA
+You:    Build a Meta campaign for Oak & Iron Remodeling targeting homeowners around York, PA
         for kitchen remodel leads at $60/day.
 Claude: loads the profile → checks the account and dataset → proposes a strategy
         (Leads, 25 mi radius, Advantage+ placements) → warns that $60/day at a $90 CPL target
@@ -486,7 +486,7 @@ Each client is a JSON file in `~/.ads-godmode/clients/<slug>.json`, outside the 
 python adsgm.py clients new d-hauss-remodeling
 python adsgm.py clients validate ~/.ads-godmode/clients/d-hauss-remodeling.json
 python adsgm.py clients check-isolation   # no account may belong to two clients
-python adsgm.py use "D-Hauss"             # active client for writes (expires after 12 h)
+python adsgm.py use "Oak & Iron"             # active client for writes (expires after 12 h)
 ```
 </details>
 
